@@ -15,7 +15,7 @@ function Hero() {
       Track your spending, optimize your budget, and reach your goals faster.      </p>
 
       <div className="mt-4 flex justify-center gap-4 sm:mt-6">
-        <a className="inline-block rounded border border-primary bg-primary px-5 py-3 font-medium text-white shadow-sm transition-colors hover:bg-green-800" href="#">
+        <a className="inline-block rounded border border-primary bg-primary px-5 py-3 font-medium text-white shadow-sm transition-colors hover:bg-green-800" href="/sign-in">
           Get Started
         </a>
 

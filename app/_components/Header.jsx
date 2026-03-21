@@ -1,9 +1,13 @@
+"use client"
 import React from 'react'
 import Image from "next/image"
 import { Button } from '@/components/ui/button'
 import Link from "next/link"
+import { useUser, UserButton } from '@clerk/nextjs'
 
 function Header() {
+
+  const { isSignedIn } = useUser()
   return (
     <div className= 'p-5 flex justify-between border shadow'> 
         <Image src={'./logo.svg'}
@@ -11,9 +15,13 @@ function Header() {
         width={160}
         height={100}
         />
-        <Button asChild>
-          <Link href="/sign-in">Get Started</Link>
-        </Button>
+        {isSignedIn?
+        <UserButton /> : 
+        <Link href={'/sign-in'}>
+        <Button>Get Started</Button>
+        </Link>
+        }
+
     </div>
   )
 }
