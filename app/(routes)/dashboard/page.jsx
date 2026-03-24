@@ -10,3 +10,11 @@ function Dashboard() {
 }
 
 export default Dashboard
+
+function Budgets() {
+  return (
+    <div>
+      Budgets
+    </div>
+  )
+}
